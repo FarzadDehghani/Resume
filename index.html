@@ -1,202 +1,351 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Resume</title>
-    <!-- font-awesome -->
-    <link
-        href="https://fonts.googleapis.com/css?family=Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i"
-        rel="stylesheet" />
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.9/css/all.css"
-        integrity="sha384-5SOiIsAziJl6AWe0HWRKTXlfcSHKmYV4RBF18PPJ173Kzn7jzMyFuTtk8JA7QQG1" crossorigin="anonymous" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css" />
-    <!-- styles -->
-    <link type="text/css" rel="stylesheet" href="css/style.css" />
-    <!-- add icon link -->
-    <link rel="icon" type="image/svg" href="assets/images/check-mark.svg" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Farzad Dehghani - Product Manager Portfolio | eKYC & B2B SaaS" />
+  <title>Farzad Dehghani | Product Manager Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="./assets/images/check-mark.svg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Local Stylesheet -->
+  <link rel="stylesheet" href="./style.css" />
 </head>
-
 <body>
-    <section class="section-center">
+  <!-- Header / Navigation -->
+  <header class="header" id="header">
+    <div class="nav-container">
+      <a href="#about" class="logo">
+        <span class="logo-dot"></span> Farzad Dehghani
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" class="active">About</a>
+        <a href="#lifecycle">Product Lifecycle</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <button id="downloadResumeBtn" class="resume-btn">
+          <i class="fa-solid fa-download"></i> Download CV
+        </button>
+      </nav>
+    </div>
+  </header>
 
-        <div class="background gradient">
+  <!-- Main Container -->
+  <main class="main-container">
+    
+    <!-- Profile Sidebar Card -->
+    <aside class="profile-card">
+      <div class="profile-avatar-wrap">
+        <img src="./assets/images/photo4921163761.jpg" alt="Farzad Dehghani" class="profile-img" onerror="this.src='https://via.placeholder.com/150/7c3aed/ffffff?text=FD'" />
+        <div class="status-indicator" title="Available for opportunities"></div>
+      </div>
+      <h1 class="profile-name">Farzad Dehghani</h1>
+      <p class="profile-title">Product Manager</p>
+      <p class="profile-company">UID | eKYC & B2B SaaS</p>
+      
+      <div class="profile-details">
+        <div class="detail-row">
+          <span>Location:</span>
+          <strong>Tehran, Iran</strong>
         </div>
-        <div class="page">
-            <header>
-                <nav>
-                    <a href="#about" class="selected" id='getAbout'>
-                        <span class="fas fa-user"></span>
-                        <span class="link">About</span>
-                    </a>
-                    <a href="#resume" id='getResume'>
-                        <span class="fas fa-file"></span>
-                        <span class="link">Resume</span>
-                    </a>
-                    <a href="#contact" id='getContact'>
-                        <span class="fas fa-at"></span>
-                        <span class="link">Contact</span>
-                    </a>
-                </nav>
-            </header>
-            <main>
-                <section id="presentation" class="profile">
-                    <div class="profile-background"></div>
-                    <div>
-                        <div class="profile-image">
-                            <img src="assets/images/photo4921163761.jpg" alt="Farzad Dehghani">
-                        </div>
-                        <h1 class="profile-name" id="nombre">Farzad Dehghani</h1>
-                        <h2 class="profile-profession">Frontend Developer</h2>
-                        <div class="profile-social" id="profile-social">
-                            <a href="https://www.linkedin.com/in/farzaddehghani/" class="fab fa-linkedin"></a>
-                            <a href="https://github.com/FarzadDehghani" class="fab fa-github"></a>
-                            <a href="https://stackoverflow.com/users/16429603/farzad-dehghani"
-                                class="fab fa-stack-overflow"></a>
-                        </div>
-                    </div>
-                </section>
-                <section id="about" class="about view">
-                    <article class="about-aboutMe">
-                        <h3 class="title">About Me</h3>
-                        <div class="line-left">
-                            <p> Hi! I`m Farzad,
-                                I am interested in web development and have been building websites with WordPress for a
-                                while. Currently, I am learning and practicing front-end web programming languages.
-                                I had the experience of implementing two sites with WordPress and I want to do projects
-                                with programming to gain deep experience and knowledge in this field.</p>
-                            <div>
-                                <div>
-                                    <span>Age . . . . </span>22
-                                </div>
-                                <div>
-                                    <span>Redifence . . . . </span>Iran
-                                </div>
-                                <div>
-                                    <span>Freelance . . . . </span>Available
-                                </div>
-                                <div>
-                                    <span>Address . . . . </span>Tehran, Iran
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-                    <article class="about-services">
-                        <h3 class="title">My Services</h3>
-                        <div class="line-left">
-                            <article class="line-down">
-                                <div class="fas fa-code"></div>
-                                <h4>WEB DEVELOPMENT</h4>
-                                <p>Modern and mobile-ready website that will help you reach all of your marketing.</p>
-                            </article>
-                            <article>
-                                <div class="fas fa-gamepad"></div>
-                                <h4>GAME DEVELOPMENT</h4>
-                                <p>Developing Web game with JavaScript.</p>
-                            </article>
-                        </div>
-                    </article>
-                </section>
-                <section id="resume" class="resume">
-                    <h3 class="title">Resume</h3>
-                    <article class="resume-lines">
-                        <section class="resume-line line-left">
-                            <h4 class="line-down"> <i class="fas fa-briefcase"></i> Experience</h4>
-                            <article class="line-down">
-                                <div class="date active">2022 - PRESENT</div>
-                                <h5 class="name">WEB DEVELOPER</h5>
-                                <h6 class="company">SAKHTEMONE</h6>
-                                <p>Web Developing</p>
-                            </article>
-                        </section>
-                        <section class="resume-line line-left">
-                            <h4 class="line-down"> <i class="fas fa-university"></i> Education</h4>
-                            <article class="line-down">
-                                <div class="date active">2019 - PRESENT</div>
-                                <h5 class="name">Computer Engineering</h5>
-                                <h6 class="company">Islamic Azad University</h6>
-                                <p>Bachelor's Degree in Computer Engineering</p>
-                            </article>
-                            <article class="line-down">
-                                <div class="date active">2023 - PRESENT</div>
-                                <h5 class="name">React Bootcamp</h5>
-                                <h6 class="company">DANESHKAR</h6>
-                                <p>HTML, CSS, JavaScript, React, Redux, NextJs, TypeScript</p>
-                            </article>
-                        </section>
-                    </article>
-                    <article class="resume-skills">
-                        <h3 class="title">My Skills</h3>
-                        <div>
-                            <section class="line-left">
-                                <h4 class="line-down"> <i class="fas fa-tv"></i> DESIGN</h4>
-                                <div class="line-down">
-                                    <div>Web Design</div>
-                                    <div>
-                                        <div style="width: 40%"></div>
-                                    </div>
-                                </div>
-                                <div class="line-down">
-                                    <div>Photoshop</div>
-                                    <div>
-                                        <div style="width: 50%"></div>
-                                    </div>
-                                </div>
-                            </section>
-                            <section class="line-left">
-                                <h4 class="line-down"><i class="fas fa-code"></i> WEB DEVELOPING</h4>
-                                <div class="line-down">
-                                    <div>HTML/CSS</div>
-                                    <div>
-                                        <div style="width: 70%"></div>
-                                    </div>
-                                </div>
-                                <div class="line-down">
-                                    <div>JavaScript</div>
-                                    <div>
-                                        <div style="width: 50%"></div>
-                                    </div>
-                                </div>
-                                <div>
-                                    <div>React</div>
-                                    <div>
-                                        <div style="width: 30%"></div>
-                                    </div>
-                                </div>
-                                <div class="line-down">
-                                    <div>WordPress</div>
-                                    <div>
-                                        <div style="width: 70%"></div>
-                                    </div>
-                                </div>
-                            </section>
-                        </div>
-                    </article>
-                </section>
-                <section id="contact" class="contact">
-                    <h3 class="title">Get in Touch</h3>
-                    <div class="contact-information line-left">
-                        <div>
-                            <span>ADDRESS . . . . </span> Tehran, Iran
-                        </div>
-                        <div>
-                            <span>EMAIL . . . . </span> www.farzad.dehghani1379@gmail.com
-                        </div>
-                        <div>
-                            <span>PHONE . . . . </span> +98-9361611393
-                        </div>
-                        <div>
-                            <span>FREELANCE . . . . </span> Available
-                        </div>
-                    </div>
-                </section>
-            </main>
+        <div class="detail-row">
+          <span>Focus:</span>
+          <strong>B2B SaaS, FinTech, API</strong>
+        </div>
+        <div class="detail-row">
+          <span>Status:</span>
+          <strong class="status-green">Open to PM Roles</strong>
+        </div>
+      </div>
+
+      <div class="social-icons">
+        <a href="https://www.linkedin.com/in/farzaddehghani/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/FarzadDehghani" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="mailto:farzad.dehghani1379@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="tel:+989361611393" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+      </div>
+
+      <button id="downloadResumeBtn2" class="btn-primary-block">
+        <i class="fa-solid fa-file-arrow-down"></i> Save This Page as CV
+      </button>
+    </aside>
+
+    <!-- Content Sections Area -->
+    <div class="content-area">
+
+      <!-- ABOUT SECTION -->
+      <section id="about" class="content-section active">
+        <div class="section-header">
+          <h2>About Me</h2>
+          <div class="header-line"></div>
+        </div>
+        <p class="lead-text">
+          Product Manager with a solid software engineering background and cross-functional expertise in product discovery, business analysis, frontend development, and eCommerce. I bridge business goals with technical execution.
+        </p>
+        
+        <div class="cards-grid">
+          <div class="info-card">
+            <i class="fa-solid fa-compass-drafting"></i>
+            <h3>Product Discovery</h3>
+            <p>Translating complex business needs, user pain points, and integration barriers into clear PRDs, user stories, and acceptance criteria.</p>
+          </div>
+          <div class="info-card">
+            <i class="fa-solid fa-chart-pie"></i>
+            <h3>Data-Driven Decisions</h3>
+            <p>Monitoring API metrics, investigating recurring system failures, and leveraging customer feedback to prioritize product backlogs.</p>
+          </div>
+          <div class="info-card">
+            <i class="fa-solid fa-network-wired"></i>
+            <h3>Cross-Functional Teamwork</h3>
+            <p>Aligning engineering, QA, sales, and management teams to ensure smooth delivery from ideation to release.</p>
+          </div>
+          <div class="info-card">
+            <i class="fa-solid fa-terminal"></i>
+            <h3>Technical Fluency</h3>
+            <p>Leveraging software engineering roots to speak developer language and reduce friction in technical execution.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUCT LIFECYCLE SECTION (Dynamic & Creative) -->
+      <section id="lifecycle" class="content-section">
+        <div class="section-header">
+          <h2>Product Lifecycle & Framework</h2>
+          <div class="header-line"></div>
+        </div>
+        <p class="lead-text">My structured approach to building scalable products through iterative product management stages.</p>
+
+        <div class="lifecycle-steps">
+          <div class="lifecycle-card" data-step="1">
+            <div class="step-num">01</div>
+            <h3>Discovery & Research</h3>
+            <p>Stakeholder interviews, user behavior analysis, identifying market gaps, and defining core problem statements.</p>
+          </div>
+          <div class="lifecycle-card" data-step="2">
+            <div class="step-num">02</div>
+            <h3>Strategy & PRD</h3>
+            <p>Writing comprehensive PRDs, defining user stories, prioritization matrix, and aligning product roadmap with business OKRs.</p>
+          </div>
+          <div class="lifecycle-card" data-step="3">
+            <div class="step-num">03</div>
+            <h3>Agile Execution</h3>
+            <p>Sprint planning, backlog refinement, cross-functional collaboration with engineering and QA, managing API integrations.</p>
+          </div>
+          <div class="lifecycle-card" data-step="4">
+            <div class="step-num">04</div>
+            <h3>Growth & Iteration</h3>
+            <p>Monitoring product health, root-cause analysis on failure rates, UX optimization, and continuous feature improvement.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE SECTION -->
+      <section id="experience" class="content-section">
+        <div class="section-header">
+          <h2>Professional Experience</h2>
+          <div class="header-line"></div>
         </div>
 
-    </section>
-    <!-- javascript -->
-    <script src="js/script.js"></script>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">June 2026 – Present</span>
+              <h3>Product Manager</h3>
+              <h4>UID — Tehran, Iran</h4>
+              <ul>
+                <li>Gather enterprise client requirements and convert them into structured PRDs and user stories.</li>
+                <li>Monitor API metrics and recurring failure rates to inform backlog and roadmap priorities.</li>
+                <li>Facilitate agile delivery across engineering, QA, sales, and customer success teams.</li>
+                <li>Drive eKYC product enhancements (OCR, liveness verification, and B2B onboarding flows).</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">March 2022 – Present</span>
+              <h3>Founder</h3>
+              <h4>Sakhtemone Store — Tehran, Iran</h4>
+              <ul>
+                <li>Founded and operated an e-commerce platform specializing in sanitary and construction products.</li>
+                <li>Designed the website, structured product catalogs, and optimized digital shopping journeys.</li>
+                <li>Leveraged customer interaction analytics to improve conversion rates and user experience.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">December 2024 – December 2025</span>
+              <h3>Business Analyst</h3>
+              <h4>ICD Group — Tehran, Iran</h4>
+              <ul>
+                <li>Converted healthcare stakeholder requirements into clear functional specs and user stories.</li>
+                <li>Eliminated ambiguities between business stakeholders and technical development teams.</li>
+                <li>Supported agile backlog refinement based on business value and implementation feasibility.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">November 2023 – December 2024</span>
+              <h3>Frontend Developer</h3>
+              <h4>SpaceOMID — Tehran, Iran</h4>
+              <ul>
+                <li>Developed web and desktop interfaces (Nextron) for satellite imagery and agricultural monitoring.</li>
+                <li>Translated complex geospatial data workflows into intuitive user interfaces.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS SECTION -->
+      <section id="skills" class="content-section">
+        <div class="section-header">
+          <h2>Skills & Expertise</h2>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3>Product Strategy</h3>
+            <div class="tag-list">
+              <span>Product Discovery</span>
+              <span>PRD & User Stories</span>
+              <span>Roadmapping</span>
+              <span>Backlog Prioritization</span>
+              <span>Acceptance Criteria</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3>Agile & Delivery</h3>
+            <div class="tag-list">
+              <span>Scrum Methodologies</span>
+              <span>Sprint Planning</span>
+              <span>Jira & Confluence</span>
+              <span>Cross-Functional Leadership</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3>Analysis & Metrics</h3>
+            <div class="tag-list">
+              <span>Root Cause Analysis</span>
+              <span>Data-Driven Decisions</span>
+              <span>Stakeholder Management</span>
+              <span>Process Optimization</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3>Domain Expertise</h3>
+            <div class="tag-list">
+              <span>API Products</span>
+              <span>eKYC & OCR</span>
+              <span>PWA Architecture</span>
+              <span>Frontend Dev</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION SECTION -->
+      <section id="education" class="content-section">
+        <div class="section-header">
+          <h2>Education</h2>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="education-list">
+          <div class="edu-item">
+            <span class="edu-date">2023 – 2026</span>
+            <h3>MSc in Computer Software Engineering</h3>
+            <p>Islamic Azad University</p>
+          </div>
+          <div class="edu-item">
+            <span class="edu-date">2019 – 2023</span>
+            <h3>BSc in Computer Software Engineering</h3>
+            <p>Islamic Azad University</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="content-section">
+        <div class="section-header">
+          <h2>Get in Touch</h2>
+          <div class="header-line"></div>
+        </div>
+        <p class="lead-text">Looking for a Product Manager with technical depth and business acumen? Let's talk.</p>
+
+        <div class="contact-grid">
+          <div class="contact-info-card">
+            <a href="mailto:farzad.dehghani1379@gmail.com" class="contact-detail">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <strong>Email</strong>
+                <span>farzad.dehghani1379@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:+989361611393" class="contact-detail">
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <strong>Phone / Telegram</strong>
+                <span>+98 936 161 1393</span>
+              </div>
+            </a>
+            <div class="contact-detail">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <strong>Location</strong>
+                <span>Tehran, Iran</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <input type="text" id="senderName" placeholder="Your Name" required />
+            </div>
+            <div class="form-group">
+              <input type="email" id="senderEmail" placeholder="Your Email" required />
+            </div>
+            <div class="form-group">
+              <textarea id="senderMessage" rows="4" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn-submit">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+            <p id="formFeedback" class="form-feedback"></p>
+          </form>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Local Script -->
+  <script src="./script.js"></script>
 </body>
-
 </html>
