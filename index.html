@@ -6,28 +6,22 @@
   <meta name="description" content="Farzad Dehghani - Product Manager Portfolio | eKYC & B2B SaaS" />
   <title>Farzad Dehghani | Product Manager Portfolio</title>
 
-  <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="./assets/images/check-mark.svg" />
 
-  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-
-  <!-- Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-  <!-- Local Stylesheet -->
   <link rel="stylesheet" href="./style.css" />
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-  <!-- Header / Navigation -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
   <header class="header" id="header">
     <div class="nav-container">
-      <a href="#about" class="logo">
-        <span class="logo-dot"></span> Farzad Dehghani
-      </a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+      <a href="#about" class="logo"><span class="logo-dot"></span> Farzad Dehghani</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
         <i class="fa-solid fa-bars"></i>
       </button>
       <nav class="nav-links" id="navLinks">
@@ -37,83 +31,64 @@
         <a href="#skills">Skills</a>
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
-        <button id="downloadResumeBtn" class="resume-btn">
-          <i class="fa-solid fa-download"></i> Download CV
-        </button>
+        <button id="downloadResumeBtn" class="resume-btn"><i class="fa-solid fa-download"></i> Download CV</button>
       </nav>
     </div>
   </header>
 
-  <!-- Main Container -->
   <main class="main-container">
-    
-    <!-- Profile Sidebar Card -->
+
     <aside class="profile-card">
       <div class="profile-avatar-wrap">
-        <img src="./assets/images/photo4921163761.jpg" alt="Farzad Dehghani" class="profile-img" onerror="this.src='https://via.placeholder.com/150/7c3aed/ffffff?text=FD'" />
+        <img src="./assets/images/photo4921163761.jpg" alt="Farzad Dehghani" class="profile-img" width="110" height="110"
+             onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 110 110%27%3E%3Crect width=%27110%27 height=%27110%27 fill=%27%237c3aed%27/%3E%3Ctext x=%2750%25%27 y=%2755%25%27 fill=%27white%27 font-size=%2738%27 font-family=%27sans-serif%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27%3EFD%3C/text%3E%3C/svg%3E'" />
         <div class="status-indicator" title="Available for opportunities"></div>
       </div>
       <h1 class="profile-name">Farzad Dehghani</h1>
-      <p class="profile-title">Product Manager</p>
+      <p class="profile-title"><span id="roleText">Product Manager</span><span class="caret"></span></p>
       <p class="profile-company">UID | eKYC & B2B SaaS</p>
-      
+
       <div class="profile-details">
-        <div class="detail-row">
-          <span>Location:</span>
-          <strong>Tehran, Iran</strong>
-        </div>
-        <div class="detail-row">
-          <span>Focus:</span>
-          <strong>B2B SaaS, FinTech, API</strong>
-        </div>
-        <div class="detail-row">
-          <span>Status:</span>
-          <strong class="status-green">Open to PM Roles</strong>
-        </div>
+        <div class="detail-row"><span>Location:</span><strong>Tehran, Iran</strong></div>
+        <div class="detail-row"><span>Focus:</span><strong>B2B SaaS, FinTech, API</strong></div>
+        <div class="detail-row"><span>Status:</span><strong class="status-green">Open to PM Roles</strong></div>
       </div>
 
       <div class="social-icons">
         <a href="https://www.linkedin.com/in/farzaddehghani/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
         <a href="https://github.com/FarzadDehghani" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-        <a href="mailto:farzad.dehghani1379@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="mailto:www.farzad.dehghani1379@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
         <a href="tel:+989361611393" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
       </div>
 
-      <button id="downloadResumeBtn2" class="btn-primary-block">
-        <i class="fa-solid fa-file-arrow-down"></i> Save This Page as CV
-      </button>
+      <button id="downloadResumeBtn2" class="btn-primary-block"><i class="fa-solid fa-file-pdf"></i> Save This Page as PDF</button>
     </aside>
 
-    <!-- Content Sections Area -->
     <div class="content-area">
 
-      <!-- ABOUT SECTION -->
-      <section id="about" class="content-section active">
-        <div class="section-header">
-          <h2>About Me</h2>
-          <div class="header-line"></div>
-        </div>
+      <!-- ABOUT -->
+      <section id="about" class="content-section reveal">
+        <div class="section-header"><h2>About Me</h2><div class="header-line"></div></div>
         <p class="lead-text">
           Product Manager with a solid software engineering background and cross-functional expertise in product discovery, business analysis, frontend development, and eCommerce. I bridge business goals with technical execution.
         </p>
-        
         <div class="cards-grid">
-          <div class="info-card">
+          <div class="info-card glow">
             <i class="fa-solid fa-compass-drafting"></i>
             <h3>Product Discovery</h3>
             <p>Translating complex business needs, user pain points, and integration barriers into clear PRDs, user stories, and acceptance criteria.</p>
           </div>
-          <div class="info-card">
+          <div class="info-card glow">
             <i class="fa-solid fa-chart-pie"></i>
             <h3>Data-Driven Decisions</h3>
             <p>Monitoring API metrics, investigating recurring system failures, and leveraging customer feedback to prioritize product backlogs.</p>
           </div>
-          <div class="info-card">
+          <div class="info-card glow">
             <i class="fa-solid fa-network-wired"></i>
             <h3>Cross-Functional Teamwork</h3>
             <p>Aligning engineering, QA, sales, and management teams to ensure smooth delivery from ideation to release.</p>
           </div>
-          <div class="info-card">
+          <div class="info-card glow">
             <i class="fa-solid fa-terminal"></i>
             <h3>Technical Fluency</h3>
             <p>Leveraging software engineering roots to speak developer language and reduce friction in technical execution.</p>
@@ -121,49 +96,51 @@
         </div>
       </section>
 
-      <!-- PRODUCT LIFECYCLE SECTION (Dynamic & Creative) -->
-      <section id="lifecycle" class="content-section">
-        <div class="section-header">
-          <h2>Product Lifecycle & Framework</h2>
-          <div class="header-line"></div>
-        </div>
-        <p class="lead-text">My structured approach to building scalable products through iterative product management stages.</p>
+      <!-- PRODUCT LIFECYCLE (rendered by script.js) -->
+      <section id="lifecycle" class="content-section reveal">
+        <div class="section-header"><h2>Product Lifecycle &amp; Framework</h2><div class="header-line"></div></div>
+        <p class="lead-text">My structured approach to building scalable products. Pick a stage, or let the loop run: every release feeds the next discovery.</p>
 
-        <div class="lifecycle-steps">
-          <div class="lifecycle-card" data-step="1">
-            <div class="step-num">01</div>
-            <h3>Discovery & Research</h3>
-            <p>Stakeholder interviews, user behavior analysis, identifying market gaps, and defining core problem statements.</p>
+        <div class="lc" id="lc">
+          <div class="orbit" id="orbit">
+            <svg viewBox="0 0 400 400" aria-hidden="true">
+              <circle class="orbit-track" cx="200" cy="200" r="150"></circle>
+              <circle class="orbit-prog" id="orbitProg" cx="200" cy="200" r="150"></circle>
+            </svg>
+            <div class="orbit-dot" id="orbitDot"><i></i></div>
+            <div class="orbit-core">
+              <i id="coreIcon" class="fa-solid fa-lightbulb"></i>
+              <b id="coreName">Discover</b>
+              <small id="coreCount">1 / 5</small>
+            </div>
           </div>
-          <div class="lifecycle-card" data-step="2">
-            <div class="step-num">02</div>
-            <h3>Strategy & PRD</h3>
-            <p>Writing comprehensive PRDs, defining user stories, prioritization matrix, and aligning product roadmap with business OKRs.</p>
-          </div>
-          <div class="lifecycle-card" data-step="3">
-            <div class="step-num">03</div>
-            <h3>Agile Execution</h3>
-            <p>Sprint planning, backlog refinement, cross-functional collaboration with engineering and QA, managing API integrations.</p>
-          </div>
-          <div class="lifecycle-card" data-step="4">
-            <div class="step-num">04</div>
-            <h3>Growth & Iteration</h3>
-            <p>Monitoring product health, root-cause analysis on failure rates, UX optimization, and continuous feature improvement.</p>
-          </div>
+          <div class="lc-panel" id="lcPanel" aria-live="polite"></div>
         </div>
+
+        <div class="lc-controls" id="lcControls">
+          <button class="lc-btn" id="lcPrev" aria-label="Previous stage"><i class="fa-solid fa-chevron-left"></i></button>
+          <button class="lc-btn" id="lcPlay" aria-label="Pause or play"><i class="fa-solid fa-pause"></i></button>
+          <button class="lc-btn" id="lcNext" aria-label="Next stage"><i class="fa-solid fa-chevron-right"></i></button>
+          <div class="lc-timer"><i id="lcTimer"></i></div>
+        </div>
+
+        <div class="board-wrap">
+          <h3 class="board-title">A sprint, in motion <small>illustrative</small></h3>
+          <div class="board" id="board" aria-hidden="true"></div>
+        </div>
+
+        <ol class="lc-print" id="lcPrint"></ol>
       </section>
 
-      <!-- EXPERIENCE SECTION -->
-      <section id="experience" class="content-section">
-        <div class="section-header">
-          <h2>Professional Experience</h2>
-          <div class="header-line"></div>
-        </div>
+      <!-- EXPERIENCE -->
+      <section id="experience" class="content-section reveal">
+        <div class="section-header"><h2>Professional Experience</h2><div class="header-line"></div></div>
+        <div class="timeline" id="timeline">
+          <div class="timeline-fill" id="timelineFill"></div>
 
-        <div class="timeline">
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot live"></div>
+            <div class="timeline-content glow">
               <span class="timeline-date">June 2026 – Present</span>
               <h3>Product Manager</h3>
               <h4>UID — Tehran, Iran</h4>
@@ -176,9 +153,9 @@
             </div>
           </div>
 
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot live"></div>
+            <div class="timeline-content glow">
               <span class="timeline-date">March 2022 – Present</span>
               <h3>Founder</h3>
               <h4>Sakhtemone Store — Tehran, Iran</h4>
@@ -190,9 +167,9 @@
             </div>
           </div>
 
-          <div class="timeline-item">
+          <div class="timeline-item reveal">
             <div class="timeline-dot"></div>
-            <div class="timeline-content">
+            <div class="timeline-content glow">
               <span class="timeline-date">December 2024 – December 2025</span>
               <h3>Business Analyst</h3>
               <h4>ICD Group — Tehran, Iran</h4>
@@ -204,9 +181,9 @@
             </div>
           </div>
 
-          <div class="timeline-item">
+          <div class="timeline-item reveal">
             <div class="timeline-dot"></div>
-            <div class="timeline-content">
+            <div class="timeline-content glow">
               <span class="timeline-date">November 2023 – December 2024</span>
               <h3>Frontend Developer</h3>
               <h4>SpaceOMID — Tehran, Iran</h4>
@@ -219,133 +196,70 @@
         </div>
       </section>
 
-      <!-- SKILLS SECTION -->
-      <section id="skills" class="content-section">
-        <div class="section-header">
-          <h2>Skills & Expertise</h2>
-          <div class="header-line"></div>
-        </div>
-
+      <!-- SKILLS -->
+      <section id="skills" class="content-section reveal">
+        <div class="section-header"><h2>Skills &amp; Expertise</h2><div class="header-line"></div></div>
         <div class="skills-grid">
-          <div class="skill-category">
+          <div class="skill-category glow">
             <h3>Product Strategy</h3>
-            <div class="tag-list">
-              <span>Product Discovery</span>
-              <span>PRD & User Stories</span>
-              <span>Roadmapping</span>
-              <span>Backlog Prioritization</span>
-              <span>Acceptance Criteria</span>
-            </div>
+            <div class="tag-list"><span>Product Discovery</span><span>PRD &amp; User Stories</span><span>Roadmapping</span><span>Backlog Prioritization</span><span>Acceptance Criteria</span></div>
           </div>
-
-          <div class="skill-category">
-            <h3>Agile & Delivery</h3>
-            <div class="tag-list">
-              <span>Scrum Methodologies</span>
-              <span>Sprint Planning</span>
-              <span>Jira & Confluence</span>
-              <span>Cross-Functional Leadership</span>
-            </div>
+          <div class="skill-category glow">
+            <h3>Agile &amp; Delivery</h3>
+            <div class="tag-list"><span>Scrum Methodologies</span><span>Sprint Planning</span><span>Jira &amp; Confluence</span><span>Cross-Functional Leadership</span></div>
           </div>
-
-          <div class="skill-category">
-            <h3>Analysis & Metrics</h3>
-            <div class="tag-list">
-              <span>Root Cause Analysis</span>
-              <span>Data-Driven Decisions</span>
-              <span>Stakeholder Management</span>
-              <span>Process Optimization</span>
-            </div>
+          <div class="skill-category glow">
+            <h3>Analysis &amp; Metrics</h3>
+            <div class="tag-list"><span>Root Cause Analysis</span><span>Data-Driven Decisions</span><span>Stakeholder Management</span><span>Process Optimization</span></div>
           </div>
-
-          <div class="skill-category">
+          <div class="skill-category glow">
             <h3>Domain Expertise</h3>
-            <div class="tag-list">
-              <span>API Products</span>
-              <span>eKYC & OCR</span>
-              <span>PWA Architecture</span>
-              <span>Frontend Dev</span>
-            </div>
+            <div class="tag-list"><span>API Products</span><span>eKYC &amp; OCR</span><span>PWA Architecture</span><span>Frontend Dev</span></div>
           </div>
         </div>
       </section>
 
-      <!-- EDUCATION SECTION -->
-      <section id="education" class="content-section">
-        <div class="section-header">
-          <h2>Education</h2>
-          <div class="header-line"></div>
-        </div>
-
+      <!-- EDUCATION -->
+      <section id="education" class="content-section reveal">
+        <div class="section-header"><h2>Education</h2><div class="header-line"></div></div>
         <div class="education-list">
-          <div class="edu-item">
-            <span class="edu-date">2023 – 2026</span>
-            <h3>MSc in Computer Software Engineering</h3>
-            <p>Islamic Azad University</p>
-          </div>
-          <div class="edu-item">
-            <span class="edu-date">2019 – 2023</span>
-            <h3>BSc in Computer Software Engineering</h3>
-            <p>Islamic Azad University</p>
-          </div>
+          <div class="edu-item glow"><span class="edu-date">2023 – 2026</span><h3>MSc in Computer Software Engineering</h3><p>Islamic Azad University</p></div>
+          <div class="edu-item glow"><span class="edu-date">2019 – 2023</span><h3>BSc in Computer Software Engineering</h3><p>Islamic Azad University</p></div>
         </div>
       </section>
 
-      <!-- CONTACT SECTION -->
-      <section id="contact" class="content-section">
-        <div class="section-header">
-          <h2>Get in Touch</h2>
-          <div class="header-line"></div>
-        </div>
+      <!-- CONTACT -->
+      <section id="contact" class="content-section reveal">
+        <div class="section-header"><h2>Get in Touch</h2><div class="header-line"></div></div>
         <p class="lead-text">Looking for a Product Manager with technical depth and business acumen? Let's talk.</p>
-
         <div class="contact-grid">
           <div class="contact-info-card">
             <a href="mailto:farzad.dehghani1379@gmail.com" class="contact-detail">
               <i class="fa-solid fa-envelope"></i>
-              <div>
-                <strong>Email</strong>
-                <span>farzad.dehghani1379@gmail.com</span>
-              </div>
+              <div><strong>Email</strong><span>farzad.dehghani1379@gmail.com</span></div>
             </a>
             <a href="tel:+989361611393" class="contact-detail">
               <i class="fa-solid fa-phone"></i>
-              <div>
-                <strong>Phone / Telegram</strong>
-                <span>+98 936 161 1393</span>
-              </div>
+              <div><strong>Phone / Telegram</strong><span>+98 936 161 1393</span></div>
             </a>
             <div class="contact-detail">
               <i class="fa-solid fa-location-dot"></i>
-              <div>
-                <strong>Location</strong>
-                <span>Tehran, Iran</span>
-              </div>
+              <div><strong>Location</strong><span>Tehran, Iran</span></div>
             </div>
           </div>
 
           <form class="contact-form" id="contactForm">
-            <div class="form-group">
-              <input type="text" id="senderName" placeholder="Your Name" required />
-            </div>
-            <div class="form-group">
-              <input type="email" id="senderEmail" placeholder="Your Email" required />
-            </div>
-            <div class="form-group">
-              <textarea id="senderMessage" rows="4" placeholder="Your Message" required></textarea>
-            </div>
-            <button type="submit" class="btn-submit">
-              <i class="fa-solid fa-paper-plane"></i> Send Message
-            </button>
-            <p id="formFeedback" class="form-feedback"></p>
+            <div class="form-group"><input type="text" id="senderName" placeholder="Your Name" required /></div>
+            <div class="form-group"><input type="email" id="senderEmail" placeholder="Your Email" required /></div>
+            <div class="form-group"><textarea id="senderMessage" rows="4" placeholder="Your Message" required></textarea></div>
+            <button type="submit" class="btn-submit"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+            <p id="formFeedback" class="form-feedback" role="status"></p>
           </form>
         </div>
       </section>
-
     </div>
   </main>
 
-  <!-- Local Script -->
-  <script src="./script.js"></script>
+  <script src="./script.js" defer></script>
 </body>
 </html>
